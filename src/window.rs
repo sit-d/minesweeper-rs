@@ -200,7 +200,7 @@ unsafe fn SetWindowLong(window: HWND, index: WINDOW_LONG_PTR_INDEX, value: isize
 #[allow(non_snake_case)]
 #[cfg(target_pointer_width = "32")]
 unsafe fn GetWindowLong(window: HWND, index: WINDOW_LONG_PTR_INDEX) -> isize {
-    use windows::Win32::UI::WindowsAndMessaging::SetWindowLongW;
+    use windows::Win32::UI::WindowsAndMessaging::GetWindowLongW;
 
     GetWindowLongW(window, index) as _
 }
